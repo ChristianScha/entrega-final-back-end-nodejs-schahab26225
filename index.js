@@ -1,6 +1,8 @@
 import bodyParser from "body-parser";
 import cors from "cors";
 import express from "express";
+import authRouter from "./src/routes/auth.routes.js";
+import rutasProductos from "./src/routes/products.routes.js";
 
 const app = express();
 
@@ -16,6 +18,9 @@ app.use((req, res, next) => {
   console.log(`Datos recibidos: ${req.method} ${req.url}`);
   next();
 });
+
+app.use("/auth", authRouter);
+app.use("/api", rutasProductos);
 
 app.use((req, res, next) => {
   //console.log("test 2")
