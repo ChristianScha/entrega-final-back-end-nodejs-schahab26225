@@ -1,0 +1,31 @@
+{
+  "name": "entrega-final-back-end-nodejs-schahab26225",
+  "version": "1.0.0",
+  "description": "Entrega final proyecto Back End",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ChristianScha/entrega-final-back-end-nodejs-schahab26225.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "body-parser": "^2.4.0",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.9",
+    "express": "^5.3.0",
+    "firebase": "^13.2.0",
+    "jsonwebtoken": "^9.0.3"
+  },
+  "bugs": {
+    "url": "https://github.com/ChristianScha/entrega-final-back-end-nodejs-schahab26225/issues"
+  },
+  "homepage": "https://github.com/ChristianScha/entrega-final-back-end-nodejs-schahab26225#readme"
+}
