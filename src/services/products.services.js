@@ -19,3 +19,5 @@ export const getProductService = async (id) => {
   const product = await obtenerPorId(id);
   return product;
 };
+
+export const createProductService = async (product) => {};
