@@ -60,3 +60,14 @@ export const crearProducto = async (nuevoProducto) => {
     throw error;
   }
 };
+
+export const eliminarProducto = async (idDocumento) => {
+  try {
+    const docRef = doc(db, "products", idDocumento);
+    await deleteDoc(docRef);
+    return idDocumento;
+  } catch (error) {
+    console.error(`Error eliminando el producto con ID ${idDocumento}:`, error);
+    throw error;
+  }
+};

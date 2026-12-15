@@ -20,4 +20,12 @@ export const getProductService = async (id) => {
   return product;
 };
 
-export const createProductService = async (product) => {};
+export const createProductService = async (product) => {
+  const product = await crearProducto(product);
+  return product;
+};
+
+export const deleteProductService = async (id) => {
+  const id_eliminado = await eliminarProducto(id);
+  return id_eliminado;
+};

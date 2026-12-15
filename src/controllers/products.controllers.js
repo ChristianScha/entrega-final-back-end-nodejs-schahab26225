@@ -81,9 +81,9 @@ export async function deleteProduct(req, res) {
   const id = req.params.id;
   if (id) {
     try {
-      const product = await deleteProductService(id);
-      console.log(product);
-      if (product) {
+      const id_eliminado = await deleteProductService(id);
+      console.log(id_eliminado);
+      if (id_eliminado) {
         res.send({
           message: "Producto eliminado",
           data: id,
